@@ -9,7 +9,7 @@ select DATEPART(d, '2015-01-13')  -- 13
 
 Auch C# sollte gehen:
 ```csharp
-using (SqlConnection conn = new SqlConnection("Server=SQL2012-Srv03;Database=evi_Sachware_ZEUS_GLS;Integrated Security=true;"))
+using (SqlConnection conn = new SqlConnection("Server=dbserver;Database=db;Integrated Security=true;"))
 {
     conn.Open();
  
